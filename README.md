@@ -8,6 +8,7 @@ AIM:
 To design a web application for a standard calculator with minimum of five operations using JavaScript.
 
 DESIGN STEPS:
+
 Step 1:
 Clone the github repository.
 
